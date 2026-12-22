@@ -5,21 +5,21 @@
 
 [![WarnView — Visit warnview.com](./studio.png)](https://warnview.com)
 
-I build software at **[WarnView](https://warnview.com)** in Santiago, Chile. Here’s a look at our web projects and a Windows tool I work on.
+I build web applications and workflow automation tools at **[WarnView](https://warnview.com)** in Santiago, Chile.
 
 ## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://warnview.com"><img src="./warnview.png" width="100%" alt="WarnView — homepage"></a>
+<a href="https://warnview.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./warnview.png"><img src="./warnview.gif" width="100%" alt="WarnView — how customer inquiries become bookings"></picture></a>
 <p><strong><a href="https://warnview.com">WarnView</a></strong><br>
 Custom websites and tools for bookings, customer support and follow-ups.</p>
 <a href="https://warnview.com">Visit WarnView</a>
 </td>
 
 <td width="50%" valign="top">
-<a href="https://atalayachile.com"><img src="./atalaya.png" width="100%" alt="Atalaya — homepage"></a>
+<a href="https://atalayachile.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./atalaya.png"><img src="./atalaya.gif" width="100%" alt="Atalaya — Chilean media monitoring and news alerts"></picture></a>
 <p><strong><a href="https://atalayachile.com">Atalaya</a></strong><br>
 Chilean news alerts for teams tracking their brand, competitors or industry.</p>
 <a href="https://atalayachile.com">Explore Atalaya</a>
@@ -27,14 +27,14 @@ Chilean news alerts for teams tracking their brand, competitors or industry.</p>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="./winshot.png"><img src="./winshot.png" width="100%" alt="WinShot — two kittens with arrows and captions"></a>
+<a href="./winshot.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./winshot.png"><img src="./winshot.gif" width="100%" alt="WinShot — adding a circle, arrows and captions to a photo of two kittens"></picture></a>
 <p><strong><a href="./winshot.png">WinShot</a></strong><br>
 Capture a screen on Windows, circle a detail and add arrows and captions.</p>
-<a href="./winshot-before.png">Before</a> · <a href="./winshot.png">After</a>
+<a href="./winshot.gif">Demo</a> · <a href="./winshot-before.png">Before</a> · <a href="./winshot.png">After</a>
 </td>
 
 <td width="50%" valign="top">
-<a href="https://www.curriculum-gratis.cl"><img src="./cv.png" width="100%" alt="Currículum Gratis Chile — homepage"></a>
+<a href="https://www.curriculum-gratis.cl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cv.png"><img src="./cv.gif" width="100%" alt="Currículum Gratis Chile — résumé templates"></picture></a>
 <p><strong><a href="https://www.curriculum-gratis.cl">Currículum Gratis Chile</a></strong><br>
 Build a résumé, check ATS compatibility and export a PDF without signing up.</p>
 <a href="https://www.curriculum-gratis.cl">Create a résumé</a>
@@ -45,12 +45,6 @@ Build a résumé, check ATS compatibility and export a PDF without signing up.</
 <img src="./tools.png" width="22" align="absmiddle" alt=""> &nbsp; **My stack**<br>`TypeScript` `React` `Next.js` `Python`
 
 ---
-
-<img src="./book.png" width="24" align="absmiddle" alt=""> &nbsp; **[Manual Sol](https://github.com/Mark-soni/Manual-sol)** · Handbook in Spanish  
-A look at the engineering decisions behind Atalaya and how we tested them.
-
-<img src="./timer.png" width="24" align="absmiddle" alt=""> &nbsp; **[Spike Planting](https://github.com/Mark-soni/Spike-Planting)** · Python desktop overlay  
-Hold `4` for two seconds to start a 45-second countdown in Valorant without leaving the game.
 
 <p align="center">
   <img src="./mail.png" width="22" align="absmiddle" alt=""> &nbsp;
