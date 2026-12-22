@@ -42,6 +42,14 @@ A Windows launcher that lets you find a screenshot and open it in WinShot withou
 </tr>
 </table>
 
+## Automation
+
+<a href="./instagram-demo.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./instagram-demo.png"><img src="./instagram-demo.gif" width="100%" alt="Illustrated n8n demo showing an approved carousel, media preparation, status checks and publication on Instagram"></picture></a>
+
+**[Instagram publishing for Atalaya](./instagram-demo.gif)** · n8n
+
+I built a workflow that takes approved posts, prepares the media, waits for Instagram to finish processing and saves the published link. This demo uses a fictional account and sample images.
+
 <img src="./tools.png" width="22" align="absmiddle" alt=""> &nbsp; **My stack**<br>`TypeScript` `React` `Next.js` `Python`
 
 ---
