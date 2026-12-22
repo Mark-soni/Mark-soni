@@ -34,10 +34,10 @@ Capture a screen on Windows, circle a detail and add arrows and captions.</p>
 </td>
 
 <td width="50%" valign="top">
-<a href="https://www.curriculum-gratis.cl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cv.png"><img src="./cv.gif" width="100%" alt="Currículum Gratis Chile — résumé templates"></picture></a>
-<p><strong><a href="https://www.curriculum-gratis.cl">Currículum Gratis Chile</a></strong><br>
-Build a résumé, check ATS compatibility and export a PDF without signing up.</p>
-<a href="https://www.curriculum-gratis.cl">Create a résumé</a>
+<a href="./wincast.gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./wincast.png"><img src="./wincast.gif" width="100%" alt="WinCast — searching for WinShot commands and browsing captures"></picture></a>
+<p><strong><a href="./wincast.gif">WinCast</a></strong><br>
+A keyboard launcher for Windows. Find WinShot commands, assign shortcuts and browse recent captures.</p>
+<a href="./wincast.gif">Demo</a> · <a href="./wincast.png">Action panel</a>
 </td>
 </tr>
 </table>
