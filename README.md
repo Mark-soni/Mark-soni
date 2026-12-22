@@ -1,4 +1,7 @@
-![Marcelo Vivanco · Full-stack developer · Santiago, Chile](./santiago.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./santiago.png">
+  <img src="./santiago.gif" alt="Marcelo Vivanco · Full-stack developer · Santiago, Chile">
+</picture>
 
 I build web apps and desktop tools. I like the small details that keep people in flow, like a timer you can start without leaving a game.
 
