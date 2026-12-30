@@ -1,10 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 864 184" width="864" height="184" role="img" aria-labelledby="title desc">
   <title id="title">211-day contribution streak</title>
-  <desc id="desc">Jun 3 – Dec 30, 2026. In the past year, 221 active days and 2,532 contributions.</desc>
+  <desc id="desc">Jun 3 – Dec 30, 2026. In the past year, 221 active days and 2,534 contributions.</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       svg:not(:target) #shine { animation: sweep 4.8s linear infinite; }
       svg:not(:target) #glint { animation: twinkle 4.8s ease-in-out infinite; }
+      svg:not(:target) .star {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: starlight 9.6s ease-in-out var(--delay) infinite;
+      }
+      @keyframes starlight {
+        0%, 10%, 100% { transform: scale(1); filter: none; }
+        4% { transform: scale(1.55); filter: brightness(1.4) drop-shadow(0 0 3px #ffbf76); }
+      }
       @keyframes sweep {
         0%, 5% { transform: translateX(-14px); }
         23%, 100% { transform: translateX(30px); }
@@ -29,10 +38,18 @@
   <rect width="864" height="184" rx="12" fill="url(#sky)"/>
   <g fill="#847ea5" shape-rendering="crispEdges">
     <path d="M18 78h2v2h-2zM77 20h2v2h-2zM131 29h3v3h-3zM29 156h2v2h-2zM161 98h2v2h-2zM183 51h2v2h-2zM116 162h2v2h-2zM203 171h2v2h-2zM486 32h2v2h-2zM511 144h3v3h-3zM829 81h2v2h-2zM796 23h2v2h-2zM758 154h2v2h-2zM650 16h2v2h-2zM407 149h2v2h-2zM367 13h2v2h-2z"/>
-    <use href="#spark" x="37" y="36" fill="#ffbe91"/>
-    <use href="#spark" x="159" y="59" fill="#fff2d7"/>
-    <use href="#spark" x="55" y="117" fill="#fff2d7"/>
-    <use href="#spark" x="147" y="136" fill="#ffbe91"/>
+    <g transform="translate(37 36)">
+      <use href="#spark" class="star" style="--delay: 3.2s" fill="#ffbe91"/>
+    </g>
+    <g transform="translate(159 59)">
+      <use href="#spark" class="star" style="--delay: 1.3s" fill="#fff2d7"/>
+    </g>
+    <g transform="translate(55 117)">
+      <use href="#spark" class="star" style="--delay: 6.4s" fill="#fff2d7"/>
+    </g>
+    <g transform="translate(147 136)">
+      <use href="#spark" class="star" style="--delay: 8.1s" fill="#ffbe91"/>
+    </g>
     <use href="#spark" x="827" y="35" fill="#ffbe91"/>
   </g>
   <g transform="translate(41 31) scale(4)" shape-rendering="crispEdges">
@@ -74,7 +91,7 @@
     <text x="197" y="141" font-size="22" fill="#c5cce0">Jun 3 – Dec 30, 2026</text>
     <g font-size="22" fill="#c5cce0">
       <text x="582" y="94"><tspan fill="#faf5ee" font-size="29" font-weight="bold">221</tspan> active days</text>
-      <text x="582" y="139"><tspan fill="#faf5ee" font-size="29" font-weight="bold">2,532</tspan> contributions</text>
+      <text x="582" y="139"><tspan fill="#faf5ee" font-size="29" font-weight="bold">2,534</tspan> contributions</text>
     </g>
   </g>
 </svg>
