@@ -50,7 +50,9 @@
     <g transform="translate(147 136)">
       <use href="#spark" class="star" style="--delay: 8.1s" fill="#ffbe91"/>
     </g>
-    <use href="#spark" x="827" y="35" fill="#ffbe91"/>
+    <g transform="translate(827 35)">
+      <use href="#spark" class="star" style="--delay: 4.2s" fill="#ffbe91"/>
+    </g>
   </g>
   <g transform="translate(41 31) scale(4)" shape-rendering="crispEdges">
     <!-- Cup handles, stem and plinth -->
