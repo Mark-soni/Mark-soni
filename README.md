@@ -66,4 +66,7 @@ I built a workflow that takes approved posts, prepares the media, waits for Inst
   <img src="https://raw.githubusercontent.com/Mark-soni/Mark-soni/profile-assets/achievement.svg" width="100%" alt="GitHub achievement — longest contribution streak since 2026, active days and contributions in the past year">
 </picture>
 
-<img src="./night.png" width="100%" alt="">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./night.png">
+  <img src="./night.gif" width="100%" alt="">
+</picture>
