@@ -61,6 +61,9 @@ I built a workflow that takes approved posts, prepares the media, waits for Inst
   <a href="https://www.instagram.com/marcekfskfs/">Instagram</a>
 </p>
 
-<img src="https://raw.githubusercontent.com/Mark-soni/Mark-soni/profile-assets/achievement.svg" width="100%" alt="GitHub achievement — longest contribution streak since 2026, active days and contributions in the past year">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mark-soni/Mark-soni/profile-assets/achievement.svg#still">
+  <img src="https://raw.githubusercontent.com/Mark-soni/Mark-soni/profile-assets/achievement.svg" width="100%" alt="GitHub achievement — longest contribution streak since 2026, active days and contributions in the past year">
+</picture>
 
 <img src="./night.png" width="100%" alt="">
