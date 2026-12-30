@@ -1,0 +1,32 @@
+name: Update contribution achievement
+
+on:
+  schedule:
+    - cron: '37 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Mark-soni/Mark-soni'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Render public activity
+        run: python3 .github/achievement.py
+      - name: Update only the trophy image on the assets branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file="repos/$GITHUB_REPOSITORY/contents/achievement.svg"
+          current=$(gh api "$file?ref=profile-assets" --jq .sha)
+          if [ "$current" != "$(git hash-object achievement.svg)" ]; then
+            gh api --method PUT "$file" -f branch=profile-assets -f sha="$current" \
+              -f message="Refresh contribution achievement" \
+              -f content="$(base64 -w0 achievement.svg)" --silent
+          fi
