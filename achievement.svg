@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 184" width="864" height="184" role="img" aria-labelledby="title desc">
+  <title id="title">211-day contribution streak</title>
+  <desc id="desc">Jun 3 – Dec 30, 2026. In the past year, 221 active days and 2,526 contributions.</desc>
+  <defs>
+    <radialGradient id="sky" cx=".12" cy=".46" r=".56" gradientTransform="translate(0 -0.92) scale(1 3)">
+      <stop stop-color="#433052"/><stop offset=".45" stop-color="#201e38"/><stop offset="1" stop-color="#10182e"/>
+    </radialGradient>
+    <path id="spark" d="M0 -7h2v6h4v2H2v6H0V1h-4v-2h4z"/>
+  </defs>
+  <rect width="864" height="184" rx="12" fill="url(#sky)"/>
+  <g fill="#847ea5" shape-rendering="crispEdges">
+    <path d="M18 78h2v2h-2zM77 20h2v2h-2zM131 29h3v3h-3zM29 156h2v2h-2zM161 98h2v2h-2zM183 51h2v2h-2zM116 162h2v2h-2zM203 171h2v2h-2zM486 32h2v2h-2zM511 144h3v3h-3zM829 81h2v2h-2zM796 23h2v2h-2zM758 154h2v2h-2zM650 16h2v2h-2zM407 149h2v2h-2zM367 13h2v2h-2z"/>
+    <use href="#spark" x="37" y="36" fill="#ffbe91"/>
+    <use href="#spark" x="159" y="59" fill="#fff2d7"/>
+    <use href="#spark" x="55" y="117" fill="#fff2d7"/>
+    <use href="#spark" x="147" y="136" fill="#ffbe91"/>
+    <use href="#spark" x="827" y="35" fill="#ffbe91"/>
+  </g>
+  <g transform="translate(41 31) scale(4)" shape-rendering="crispEdges">
+    <!-- Cup handles, stem and plinth -->
+    <path fill="#d9754e" d="M6 5H2v6h1v2h2v2h4v-2H6v-2H5V8h2zm17 0h4v6h-1v2h-2v2h-4v-2h3v-2h1V8h-2zM12 17h5v5h2v2h-9v-2h2z"/>
+    <path fill="#ffcf77" d="M6 4H1v6h1v2h2v2h4v-2H5v-2H4V6h2zm17 0h5v6h-1v2h-2v2h-4v-2h3v-2h1V6h-2zM13 18h2v4h-2zM11 22h7v1h-7z"/>
+    <path fill="#fff0bb" d="M1 4h5v1H2v4H1zM23 4h5v1h-5z"/>
+    <path fill="#100f24" d="M8 23h13v5h2v2H6v-2h2z"/>
+    <path fill="#8e5870" d="M8 23h13v5H8zM6 28h17v1H6z"/>
+    <path fill="#533b5a" d="M9 24h12v4H9z"/>
+    <path fill="#ffd282" d="M11 25h7v2h-7z"/>
+    <path fill="#fff0bb" d="M11 25h4v1h-4zM6 28h4v1H6z"/>
+    <!-- Stepped gold bowl with an inset star -->
+    <path fill="#d8754f" d="M6 3h17v9h-1v2h-2v2h-2v2h-7v-2H9v-2H7v-2H6z"/>
+    <path fill="#ffa54f" d="M6 3h15v9h-1v2h-2v2h-7v-1H9v-2H7v-2H6z"/>
+    <path fill="#ffd572" d="M7 3h12v9h-1v2h-7v-1H9v-2H7z"/>
+    <path fill="#fff3c4" d="M7 4h2v6H7zM9 10h1v2H9z"/>
+    <path fill="#b75a42" d="M14 5h1v2h1v1h3v1h-1v1h-1v1h1v2h-2v-1h-3v1h-2v-2h1v-1h-1V9h-1V8h3V7h1z"/>
+    <path fill="#ffb853" d="M5 1h19v3H5z"/>
+    <path fill="#ffdf91" d="M5 1h17v2H5z"/>
+    <path fill="#fff4c9" d="M5 1h10v1H5z"/>
+  </g>
+  <path stroke="#3a415f" d="M544 33v118"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#faf5ee">
+    <g font-family="Consolas, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#ffbd91">
+      <text x="197" y="47">ACHIEVEMENT UNLOCKED</text>
+      <text x="582" y="47">PAST YEAR</text>
+    </g>
+    <text x="194" y="102" font-size="42" font-weight="700">211-day streak</text>
+    <text x="197" y="141" font-size="22" fill="#c5cce0">Jun 3 – Dec 30, 2026</text>
+    <g font-size="22" fill="#c5cce0">
+      <text x="582" y="94"><tspan fill="#faf5ee" font-size="29" font-weight="bold">221</tspan> active days</text>
+      <text x="582" y="139"><tspan fill="#faf5ee" font-size="29" font-weight="bold">2,526</tspan> contributions</text>
+    </g>
+  </g>
+</svg>
