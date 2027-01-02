@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 864 184" width="864" height="184" role="img" aria-labelledby="title desc">
-  <title id="title">213-day contribution streak</title>
-  <desc id="desc">Jun 3, 2026 – Jan 1, 2027. In the past year, 223 active days and 2,582 contributions.</desc>
+  <title id="title">214-day contribution streak</title>
+  <desc id="desc">Jun 3, 2026 – Jan 2, 2027. In the past year, 224 active days and 2,583 contributions.</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       svg:not(:target) #shine { animation: sweep 4.8s linear infinite; }
@@ -89,11 +89,11 @@
       <text x="197" y="47">ACHIEVEMENT UNLOCKED</text>
       <text x="582" y="47">PAST YEAR</text>
     </g>
-    <text x="194" y="102" font-size="42" font-weight="700">213-day streak</text>
-    <text x="197" y="141" font-size="22" fill="#c5cce0">Jun 3, 2026 – Jan 1, 2027</text>
+    <text x="194" y="102" font-size="42" font-weight="700">214-day streak</text>
+    <text x="197" y="141" font-size="22" fill="#c5cce0">Jun 3, 2026 – Jan 2, 2027</text>
     <g font-size="22" fill="#c5cce0">
-      <text x="582" y="94"><tspan fill="#faf5ee" font-size="29" font-weight="bold">223</tspan> active days</text>
-      <text x="582" y="139"><tspan fill="#faf5ee" font-size="29" font-weight="bold">2,582</tspan> contributions</text>
+      <text x="582" y="94"><tspan fill="#faf5ee" font-size="29" font-weight="bold">224</tspan> active days</text>
+      <text x="582" y="139"><tspan fill="#faf5ee" font-size="29" font-weight="bold">2,583</tspan> contributions</text>
     </g>
   </g>
 </svg>
